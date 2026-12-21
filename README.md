@@ -18,6 +18,7 @@ Historical modifications listed in the code:
 - **Emmanuel Lochin**
   - added `UseNet()`
   - added signal handling
+  - added configuration options
 
 ## What the program does
 
