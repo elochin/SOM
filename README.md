@@ -61,7 +61,7 @@ Defined in `som.c`:
 
 - SOM grid: `ROWS=25`, `COLS=25`
 - Dimensions: `N=2` (input), `M=1` (output), `C=ROWS*COLS`
-- Training: `TRAIN_STEPS=10000`, `BALANCED=100`
+- Training: `TRAIN_STEPS=8000`, `BALANCED=100`
 - Physics:
   - `L=1.0`, `MC=1.0`, `MP=1.0`, `G=9.81`
   - time step `T=0.1`
