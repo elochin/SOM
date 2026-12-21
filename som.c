@@ -15,7 +15,7 @@
         Modified by:  Emmanuel Lochin
                       - add function UseNet(); to play with the NN
                       - handle signals
-		      - add configuration options
+		              - add configuration options
 
         Reference:    T. Kohonen
                       Self-Organized Formation
